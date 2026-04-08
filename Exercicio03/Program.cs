@@ -28,7 +28,7 @@ class Progam03
 
     static double LitrosConsumidos(double kmInicial, double kmFinal, double Combustivel)
     {
-        double combustível = kmFinal - kmInicial / Combustivel;
-        return combustível;
+        double combustível = kmFinal - kmInicial;
+        return distancia / litros;
     }
 }
